@@ -89,7 +89,7 @@ const EXAMPLES = [
 function clean(v) { return String(v || "").toLowerCase().replace(/[^a-z]/g, ""); }
 function load() { try { const s = JSON.parse(localStorage.getItem(KEY)); if (s) state = s; } catch (e) {} }
 function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
-function answered() { return Object.keys(state.answers).length; }
+function answered() { return DATA.filter(d => state.answers[d.id]).length; }
 
 async function pull(name) {
   if (!ENDPOINT.startsWith("http")) return null;
@@ -141,7 +141,7 @@ function go(i) {
   render();
 }
 function download() {
-  const rows = Object.values(state.answers);
+  const rows = DATA.filter(x => state.answers[x.id]).map(x => state.answers[x.id]);
   const blob = new Blob([rows.map(r => JSON.stringify(r)).join("\n")], { type:"application/x-ndjson" });
   const a = document.createElement("a");
   a.href = URL.createObjectURL(blob);
