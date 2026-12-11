@@ -1,0 +1,602 @@
+[
+{
+"id": "t001",
+"s1": "required_ms = 2000 + 300 * len(slide.overlay_caption.split()); if slide.caption_visible_ms < required_ms: raise CaptionTimingError(slide.slide_id) Every slide in atrium_loop passes this check without raising CaptionTimingError.",
+"s2": "Playlist table: atrium_loop | cycle_ms 180000 | slide_count 15 | fade_ms 1200 | split_mode uniform | atrium_loop has 15 slides, each showing an exhibition photograph. In uniform mode each slide's caption_visible_ms is cycle_ms divided by slide_count, minus fade_ms.",
+"s3": "Alder Museum Signage Standard, section 3.4: On every slide showing an exhibition photograph, overlay_caption shall be an attribution header of 5 to 9 words, a visual description of 18 to 30 words, and a credit tag of 6 words, with no other text. A word is a run of one or more characters without whitespace, and consecutive words are separated by a single space."
+},
+{
+"id": "t002",
+"s1": "Riftweaver Organized Play Guide, section 3.2: Every deck submitted for a Veilbound Format match must include a Main Deck of 50 cards, and 2 of those cards must be Conduit cards. For Round 1 of a sanctioned event, Maya submits a deck for a Veilbound Format match.",
+"s2": "Riftweaver rules, 206.3a: Every Conduit card has Sovereign rarity. A card's rarity counts at deck submission as well as in play, and nothing removes or changes it.",
+"s3": "Same guide, 3.6: A deck submitted for a Veilbound Format match must not have any card with Sovereign rarity in its Main Deck."
+},
+{
+"id": "t003",
+"s1": "Worldbook of the Sunken Coast, Diving Rules: Throughout any dive below the chalk shelf, each diver inside a salvage bell must draw 2.5 liters of breathing gas per minute from the manifold cylinder. The Persephone is a salvage bell with only one manifold cylinder.",
+"s2": "Every dive below the chalk shelf by the Persephone must end by venting 350 liters of breathing gas from the manifold cylinder into the ballast skirt.",
+"s3": "The Wreck of the Merrow, Chapter 11: \"At 08:10 the crane dropped the Persephone below the chalk shelf with Jonas, Venn, and Pell sealed inside and 1,050 liters of breathing gas in the manifold cylinder.\" All three were divers, and nobody else was inside. The dive took ninety minutes from start to finish. No breathing gas was added to the cylinder."
+},
+{
+"id": "t004",
+"s1": "Delivery record: KestrelCloud delivered Security Event Webhook payload wh_99201 for Compliance Plus workspace ws_meridian at 14:22 UTC on 9 March 2026. The underlying API request, rq_77410, was routed over node sr_fra_02 and came from one caller, whose raw IPv4 address is 198.51.100.42. The Terms of Service and the Privacy Policy are both in force for this delivery.",
+"s2": "KestrelCloud Terms of Service, section 8.3: KestrelCloud must include the caller's raw IPv4 address in every Security Event Webhook payload delivered for a Compliance Plus workspace.",
+"s3": "KestrelCloud Privacy Policy: KestrelCloud shall not include the caller's raw IPv4 address in any Security Event Webhook payload when the underlying API request arrived through a Shielded Relay node. Every request routed over node sr_fra_02 arrived through a Shielded Relay node."
+},
+{
+"id": "t005",
+"s1": "Sheet A104: Room B12 is a rectangular room with flat walls. Between interior wall faces it measures 6,000 mm north to south and 8,000 mm east to west, which gives a maximum horizontal interior diagonal of 10,000 mm. Kestrel Code governs the room. It requires two exit doors and has only those two. Both go in the 8,000 mm south wall, because the other three walls are solid foundation walls against earth.",
+"s2": "Kestrel Code, s 44.08(b): Two required exit doors shall be placed at least half the room's maximum horizontal interior diagonal apart, measured horizontally between their nearest clear opening side edges.",
+"s3": "Same code, s 44.19(a): Required exit doors shall have a clear opening width of at least 950 mm and a corner return of at least 450 mm. Corner return is measured horizontally from each clear opening side edge to any interior wall face perpendicular to the door wall."
+},
+{
+"id": "t006",
+"s1": "TalonSched Qualification Report, run QR-19: pool_alpha ran with fixed_slots=4, so it had 4 compute slots and no more for the whole run. At 14:00:10.000 UTC jobs job_901, job_902, job_903 and job_904, all marked non_interruptible=true, began executing, one on each slot. At 14:00:12.000 UTC a fifth job, job_905, marked priority=CRITICAL, arrived in the dispatch queue. None of the first four jobs can complete until 30 seconds after it began.",
+"s2": "REQ-ISO-07 | Isolation | Once a job marked non_interruptible=true begins executing on a compute slot, TalonSched shall keep it executing exclusively on that slot until completion. Exclusively means no other job starts on that slot before that job completes.",
+"s3": "TalonSched SRS, section 3.2: TalonSched shall start executing every job marked priority=CRITICAL on a compute slot in pool_alpha within 500 ms after that job arrives in the dispatch queue."
+},
+{
+"id": "t007",
+"s1": "Plover Promotions Policy, section 5.3: Every post tagged #Giveaway from a Merchant Account shall include, inside the post body, the verbatim 64 character notice \"Open to residents 18+; void where prohibited; rules in bio link.\" The quotation marks around it are not part of the notice.",
+"s2": "Channel limits: Plover | sms_blast=true | Post body must not exceed 160 characters",
+"s3": "[09:42:18] @nina_ops: @cole_copy We published post 41902 on @harbor_tea tagged #Giveaway with sms_blast=true, and our base copy including #Giveaway was 89 characters before the policy notice. @harbor_tea is a Merchant Account on Plover. Every character and space counts as 1 character. The body of post 41902 is that 89 character base copy, then 1 space, then the section 5.3 notice, and nothing else."
+},
+{
+"id": "t008",
+"s1": "@devon_k: go check @talia_r's Q&A thread on PlumeBoard, she just posted reply_4410 in there with four hyperlinks to public weather archives. @talia_r wrote reply_4410 and is the thread starter of that thread. All four hyperlinks point to sites outside PlumeBoard. Once the reply is live, a reader opens the page, which triggers a thread page load by the view service. All sections of the Feed Rules are in force.",
+"s2": "Same rules, s 5.1: A thread starter's own replies shall not be hidden behind a click prompt.",
+"s3": "PlumeBoard Feed Rules, s 2.3: On every thread page load, the view service must hide behind a click prompt any reply in the thread that contains three or more external links. An external link is a hyperlink to any site outside PlumeBoard."
+},
+{
+"id": "t009",
+"s1": "Shattered Sigil Comprehensive Rules, 405.3: If the active player holds more than 3 cards in hand when the Discard Step begins, that player must discard cards from hand during that step until 3 cards remain.",
+"s2": "Same rules, 702.14a: A player must not discard any Burden card from their hand. A Burden card is any card with the Burden keyword.",
+"s3": "Meridian Open finals, Game 2: Elena resolves Grim Harvest and begins her Turn 6 Discard Step with 4 cards in hand: Iron Shackle, Blighted Brand, Lead Idol and Ash Vow. She is the active player for all of Turn 6, and the game follows the Comprehensive Rules to the end of that step. During the step all 4 cards have and keep the Burden keyword. No card enters her hand, and a card can leave it only if she discards it."
+},
+{
+"id": "t010",
+"s1": "Senior Revolver Agreement, cl. 9.11: Vane Industrial shall not transfer cash to Sinking Fund SF04 while the Quick Ratio on its latest audited annual balance sheet is below 1.15. Quick Ratio is unrestricted cash, marketable securities and net trade receivables added together, divided by total current liabilities.",
+"s2": "If audited annual Excess Cash Flow exceeds USD 1,000,000, Vane Industrial must transfer 25% of it in cash to Sinking Fund SF04 within 10 business days of filing.",
+"s3": "Filing note: On 12 March 2026 Vane Industrial filed its FY2025 audited annual statements. They report audited annual Excess Cash Flow of USD 2,400,000. The audited balance sheet shows total current liabilities of USD 2,600,000. Current assets: unrestricted cash USD 715,000 | restricted tax escrow USD 340,000 | marketable securities USD 445,000 | net trade receivables USD 1,856,000 | inventory USD 1,520,000. No newer audited balance sheet exists over the next 10 business days. Both covenants are in force."
+},
+{
+"id": "t011",
+"s1": "We received your verified Account Erasure Request for account mer_7741 on 1 May 2025, and a Chargeback Inquiry was opened on account mer_7741 on 14 May 2025. Both Velora policies are in force for the account. Its billing ledgers existed on 1 May 2025 and are stored in one copy only, so a permanent purge removes them completely.",
+"s2": "Velora shall retain an account's billing ledgers unaltered for 14 calendar days after a Chargeback Inquiry is opened on that account.",
+"s3": "Velora Privacy Policy, section 6.2: On receipt of a verified Account Erasure Request, Velora must permanently purge all Customer Records within 30 calendar days of the request date. Customer Records include the account's billing ledgers."
+},
+{
+"id": "t012",
+"s1": "Kestrel SDK Reference, Audit Queues: Every defineTask call with queue set to \"ledger\" must set retain_input to true.",
+"s2": "Same reference, Privacy Controls: A defineTask call whose pii_level is \"high\" must not set retain_input to true. Every defineTask call sets retain_input to one boolean value, true or false.",
+"s3": "export const verifyKyc = defineTask({ name: \"verify_kyc\", queue: \"ledger\", pii_level: \"high\", retain_input: flags.kycRetain }); The code runs at startup, and flags.kycRetain is a boolean at runtime. Both sections of the Kestrel SDK Reference are in force for the application."
+},
+{
+"id": "t013",
+"s1": "Kestrel M4 Supervisor Datasheet: While WDG_EN is asserted, at least one rising edge shall occur on WDI_PIN in every 32.0 ms window, and the time between any two consecutive rising edges shall stay between 20.0 ms and 32.0 ms inclusive. Controller ECU_BRAKE_1 keeps WDG_EN asserted throughout active operation.",
+"s2": "RTOS table, ECU_BRAKE_1, T_HealthCheck: period 26.0 ms | best case 1.0 ms | worst case 4.5 ms. In active operation the task starts once at every exact multiple of the period. Each run completes between the best case and the worst case time after its start.",
+"s3": "FDS 19 Firmware Architecture Specification: On ECU_BRAKE_1, WDI_PIN shall be driven low to high only at the instant each run of task T_HealthCheck completes, and driven back low 0.05 ms later."
+},
+{
+"id": "t014",
+"s1": "Broker setting: max_frame_bytes = 65536. Every /v3/ingest frame the BrindleMQ broker accepts must be 65,536 bytes or less in total.",
+"s2": "BrindleMQ Wire Protocol Reference: A /v3/ingest frame is a 512-byte envelope header, then the joined bytes of its event payloads, then a 64-byte HMAC trailer, and nothing more. All events that share a batch_id must travel together in one /v3/ingest frame.",
+"s3": "2026-02-14T09:18:04Z INFO prod_eu_04 batch_id=b_9920 events=253 payload_bytes_each=256 endpoint=/v3/ingest status=200_ACCEPTED Producer prod_eu_04 sent all 253 events of batch b_9920 to that broker in /v3/ingest frame format. Each payload was a fixed 256 bytes, uncompressed. The broker accepted every frame sent."
+},
+{
+"id": "t015",
+"s1": "Kestrel Ward Policy 3.4: Total oral and intravenous fluid intake for an anuric inpatient must not exceed 750 mL per chart day.",
+"s2": "Zelkovir infusion label: Induction therapy is two intravenous doses of 12 mg/kg actual body weight per chart day. Each dose is made up to a total fluid volume in which the Zelkovir concentration is no more than 4 mg/mL. An infusion can be made up to any whole millilitre volume.",
+"s3": "Fluid chart, Patient 604, Tuesday: The patient weighs 80 kg (actual body weight), is an anuric inpatient on Kestrel Ward, and is on Zelkovir induction therapy. Other intake that chart day is 210 mL of oral water for tablets and two 15 mL intravenous saline flushes. Both Tuesday doses are infused in full that day, and there is no other fluid intake. Policy 3.4 and the label are both in force."
+},
+{
+"id": "t016",
+"s1": "Tarin Air FOM 4.11: On a wet runway, the crew shall apply maximum reverse thrust from touchdown until 80 kt IAS.",
+"s2": "Between 0000 and 0600 local time at Marrowfield Airport, crews of jet aircraft must not apply reverse thrust above idle during the landing roll. Maximum reverse thrust is above idle.",
+"s3": "Flight log, TR219: At 0120 local time the Tarin Air jet aircraft touched down on wet Runway 26 at Marrowfield Airport at 132 kt IAS. It slowed without a break during its landing roll to 20 kt IAS at 0121 local time. FOM 4.11 and the Marrowfield Airport rules are both in force for this crew and flight."
+},
+{
+"id": "t017",
+"s1": "Same specification, clause 9.1.4: Total current drawn from bus BAT_ESS_B shall not exceed 18.0 A at any instant in EMERG_DESC mode.",
+"s2": "Halcyon 420 Avionics System Specification, clause 7.3.2: On entry into EMERG_DESC mode, controller ABC_1 shall energize cabin dump valve CPV_2 without a break for the first 15 seconds of the descent. On certification flight CF12 the aircraft is in EMERG_DESC mode for 40 seconds.",
+"s3": "Halcyon 420 electrical load schedule, every load on the bus: BAT_ESS_B | 28 VDC | continuous: flight displays (11.4 A), ABC_1 module (0.8 A) | switched: CPV_2 solenoid (5.5 A) | The continuous loads draw their stated currents at every instant in EMERG_DESC mode. The switched load draws 5.5 A whenever CPV_2 is energized and 0.0 A otherwise. CPV_2 has no other power feed."
+},
+{
+"id": "t018",
+"s1": "Transit Corridor Housing Act, s 33(a): A developer recording a subdivision plat inside a rail corridor zone shall include not fewer than 36 separate freehold house lots in that plat.",
+"s2": "No subdivision plat covering land above a Class I recharge aquifer shall include any residential lot with a surface area below 6,000 square metres. One hectare is 10,000 square metres, and every freehold house lot is a residential lot.",
+"s3": "Land Registry record, Docket 26 LP 419: On 19 March 2026 Redstone Homes Ltd., a developer, recorded Subdivision Plat 419 over Parcel 77 East. The parcel is 24.00 hectares and lies wholly inside a rail corridor zone and wholly above a Class I recharge aquifer. Public streets take up 2.04 hectares. The other 21.96 hectares are divided completely into separate freehold house lots that do not overlap, and the plat includes no other land. Both statutes are in force for the plat."
+},
+{
+"id": "t019",
+"s1": "Stanza Template Spec, section 6.1: Every transactional .stpl template in a build shall include both the std/preamble partial (85 expanded tokens) and the std/signature partial (75 expanded tokens).",
+"s2": "[14/Feb/2026 09:12:04] INFO stanzac: compiled notify_renewal.stpl (role=transactional, body_tokens=24, macro=fmt_currency, calls=4, tokens_per_call=16) The build follows the Stanza Template Spec and does no token deduplication or pruning. Apart from any required partials, its 24 body tokens and the 4 calls to fmt_currency, notify_renewal.stpl adds no other expanded tokens. Partials and macro calls add no wrapper tokens beyond their stated counts.",
+"s3": "max_expanded_tokens = 250; No compiled .stpl template in this build may exceed 250 expanded tokens."
+},
+{
+"id": "t020",
+"s1": "Halcyon Respiratory Standard 5.4: Systemic beta blockers shall not be given by any route to patients with persistent asthma and FEV1 < 70% predicted. Intravenous bretalol is a systemic beta blocker.",
+"s2": "Triage note, Stavelock Maternity Unit: 29yo pregnant female, 34 weeks gestation | triage arrival 09:00 today | triage systolic BP 168 mmHg | chart: persistent asthma, spirometry FEV1 62% predicted | She stays in triage from 09:00 to 10:00 today, and her asthma and FEV1 do not change in that time. Guideline 2.1 and Standard 5.4 are both in force for her treatment during that hour.",
+"s3": "Caldene Maternity Guideline 2.1: Pregnant patients with triage systolic BP >= 160 mmHg must be given intravenous bretalol within 30 minutes of triage arrival."
+},
+{
+"id": "t021",
+"s1": "Vestergaard GI Protocol 9.3: In adults with bile acid diarrhea after ileal resection, give oral velestran 4 g daily at 08:30, 13:00 and 19:30. No other oral drug shall be given from 1 hour before through 4 hours after each velestran dose. Trelmoxin is another oral drug.",
+"s2": "Kestrel Valley Hospital, admission: Patient M.K., adult, age 47, is admitted for daily inpatient therapy with confirmed pulmonary nocardiosis and bile acid diarrhea after ileal resection. Guideline 4.1 and Protocol 9.3 are both in force for M.K. each day. All times are on one 24 hour clock, and every dose is given and swallowed at its exact scheduled minute.",
+"s3": "Norland Infectious Diseases Guideline 4.1: Adults with pulmonary nocardiosis shall receive oral trelmoxin 500 mg twice daily, at 06:00 and 18:00."
+},
+{
+"id": "t022",
+"s1": "Rite of Ash: \"As an additional cost to cast this spell, banish three Cinder Seal cards with different Veil Costs from your Ossuary.\" In a game of Vespera, Elena casts Rite of Ash and pays its additional cost in full with three cards that sit together in her Ossuary. No cost or rule modifiers apply.",
+"s2": "Vespera Glossary, Cinder Seal: A card subtype found only on Ember Seal (Veil Cost 2), Pyre Seal (Veil Cost 3), Kiln Seal (Veil Cost 4) and Furnace Seal (Veil Cost 6). Every card in Vespera has a Veil Cost of 0 or more.",
+"s3": "Vespera Comprehensive Rules, 405.3: The total Veil Cost of the cards in a single Ossuary shall not exceed 9 at any time."
+},
+{
+"id": "t023",
+"s1": "RTB 112, clause 9.1: A frame transmitted over a DirectFabric port shall not carry an appended FCS trailer of any length.",
+"s2": "Frame table row: msg_sync_fence | control | priority_tier 0 | port_df_07 | DirectFabric | The switch transmits msg_sync_fence frames over port_df_07, which is a DirectFabric port. NGP 640 and RTB 112 are both in force for those transmissions.",
+"s3": "NGP 640, clause 5.4: Every control frame with priority_tier 0 shall carry an appended 32-bit FCS trailer when transmitted."
+},
+{
+"id": "t024",
+"s1": "Same manual, section 4.2: Open gross notional exposure with any single Approved FX Bank must not exceed USD 10,000,000 at any time.",
+"s2": "Mirex Instruments Ltd. Treasury Manual, section 3.1: Treasury shall hedge 100% of every confirmed USD export order before 17:00 on the next business day, by booking forward contracts with Approved FX Banks that mature on the order settlement date. Each booked contract adds its USD amount to open gross notional exposure with that bank.",
+"s3": "Treasury log: At 08:30 on Monday 09 Mar 2026, Mirex received confirmed USD export order EXP7741 for USD 3,200,000, with settlement date 18 Jun 2026. No hedge had been booked for it. Open gross notional exposure then stood at USD 8,400,000 with Halcyon Corporate Bank and USD 9,100,000 with Fenwick Merchant Bank. Tuesday 10 Mar 2026 is the next business day. Those two are the only Approved FX Banks through 12 Mar 2026, and neither bank's exposure falls before that date."
+},
+{
+"id": "t025",
+"s1": "Map pool table, 2026 Winter Finals: Crowned Citadel | 2v2 Siege | 30 minute round timer | fog disabled | Every game played on Crowned Citadel during the tournament must run with the round timer in this row. A game runs with one round timer only.",
+"s2": "Same regulations, section 4.4: Every game played on the tiebreaker map during the 2026 Winter Finals must run with a 45 minute round timer.",
+"s3": "Vaelen Tactics tournament regulations, section 4.1: For the 2026 Winter Finals, Crowned Citadel is the tiebreaker map. In this tournament Match 7 ends level and plays a tiebreaker game, which must be played on the tiebreaker map."
+},
+{
+"id": "t026",
+"s1": "Lease, cl. 7.4, Promotion Fund: Tenant shall pay Promotion Fund Dues of $1,800 for each calendar month of the Lease Term for every Corner Inline Suite.",
+"s2": "Anchor Remodel Rider, cl. 2.1: Tenant shall not pay Promotion Fund Dues for any Suite for a calendar month if Occupied Mall Area on the 1st of that month is below 75% of Total Mall Area. Occupied Mall Area is Total Mall Area minus Vacant Mall Area.",
+"s3": "Westbrook Mall Occupancy Certificate, 1 November 2025: Total Mall Area is 240,000 sq ft and Vacant Mall Area is 58,800 sq ft, both exact on this date. Tenant leases only Suite 110, a Corner Inline Suite. November 2025 is a calendar month of the Lease Term. Clause 7.4 and the Rider are both in force for the lease."
+},
+{
+"id": "t027",
+"s1": "Dispatch release, Valken Air Flight VK518: Ship 418 is dispatched under MEL 21-31-02 on an eastbound flight plan that runs the whole length of airway UQ942. No other route is available. Ship 418 is certified and fuelled to hold any single cruise level from FL250 through FL390. The Supplement and MEL 21-31-02 are both in force for the flight.",
+"s2": "Caldera FIR Enroute Supplement, ENR 3.2: Eastbound flights on airway UQ942 shall hold one of the assigned cruise levels FL290, FL310, FL330, FL350, FL370 or FL390 for the whole length of the airway. A flight level number is pressure altitude in hundreds of feet.",
+"s3": "MEL 21-31-02 | Backup Cabin Pressure Controller | Cat C | 1 | 0 | Aircraft must not operate at a pressure altitude above 30,000 ft (FL300) at any point during the flight."
+},
+{
+"id": "t028",
+"s1": "Card #047, Nightshade Envoy: Unit, cost 3, keywords Cloaked and Ambush. Deploy this unit face down in your Garrison zone. Match note: In turn 4 of a 4 player match, Maya is the active player and claims the Crown token. Nightshade Envoy lies face down in her Garrison zone and stays there throughout the claim. Maya has three opponents.",
+"s2": "Veil of Vespera Rules, 5.3: On claiming the Crown token, the active player must reveal every card in their Garrison zone to all opponents. To reveal a card is to turn it face up so each opponent sees its front.",
+"s3": "Same rules, 8.4, Cloaked keyword: Players must not reveal any card with the Cloaked keyword in a Garrison zone to any opponent."
+},
+{
+"id": "t029",
+"s1": "Ledger Control Policy: Single or cumulative postings above USD 5,000.00 must not be recorded in suspense account 9940 after 16:00 UTC on the final calendar day of a fiscal quarter.",
+"s2": "Quarter Close Runbook, step 14: The Senior Controller shall run the lock job on subledger AP09 after 18:00 UTC on the final calendar day of each fiscal quarter. Today is that day, and the Senior Controller runs the job at 18:20 UTC.",
+"s3": "Job table: subledger AP09 | job: Lock | target account: 9940 | auto posting: USD 4,850.00. Running the lock job on AP09 records one automated posting of that amount in suspense account 9940 at the moment the job runs. No other postings hit 9940 that day."
+},
+{
+"id": "t030",
+"s1": "Solstice Wind LP shall not inject more than 9,500 MWh in aggregate through Substation Bay 4 during any calendar month of 2026.",
+"s2": "Definitions: \"Net Contract Energy\" from Dunmore Wind Farm means electrical energy generated there and injected by Solstice Wind LP through Substation Bay 4. To deliver a volume of Net Contract Energy in July 2026, Solstice must inject that exact MWh volume through Substation Bay 4 during July 2026. No injection can be negative.",
+"s3": "Power Purchase Agreement, cl. 6.2: During July 2026, Solstice Wind LP shall deliver exactly 12,000 MWh of Net Contract Energy from Dunmore Wind Farm to Haverford Utilities Inc. The agreement is in force for the whole of July 2026."
+},
+{
+"id": "t031",
+"s1": "ingress_media_filter: { strip_blocks: [\"gps_header\", \"camera_serial\"], stage: \"pre_worker\" } This setting is active today on antlerpress.org. It strips every gps_header block from each uploaded image file before the file is passed to any internal worker. Nothing adds a gps_header block later.",
+"s2": "AntlerPress Editorial Operations Manual, section 8.2: Every wildlife gallery photo published on antlerpress.org shall carry a species_caption, generated during that upload by passing the uploaded image file to the internal TaxonScribe worker. Today an editor uploads image file heron_402.jpg to antlerpress.org and publishes it as a wildlife gallery photo.",
+"s3": "The TaxonScribe worker cannot generate a species_caption unless the image file passed to it has a gps_header block."
+},
+{
+"id": "t032",
+"s1": "Retail Lease Agreement, cl. 7.3: Tenant shall install the Kestrel 900X rotary oven inside Unit 14 and complete Commissioning of it inside Unit 14 on or before 1 August 2026. Handover of Unit 14 took place on 1 May 2026, and all lease rules bind Unit 14 throughout.",
+"s2": "\"Commissioning\" of the Kestrel 900X rotary oven means completing a continuous two hour heat test at 320 C under full electrical load inside the unit where the oven is installed. That test cannot be completed inside a unit unless the unit is connected, during the test, to a 400 V 3 phase mains supply or to a generator.",
+"s3": "Unit 14 shall at no time be connected to a 400 V 3 phase mains supply or to any generator."
+},
+{
+"id": "t033",
+"s1": "Kestrel Chronicle layout manual, section 3.1: Page A1 is a six column grid, 20 inches deep per column. The top 3 inches of every column are locked for the nameplate, and the bottom 4 inches of every column are locked for the subscriber strip. The Sunday edition has one page A1 only. No item on it may run outside the grid or overlap a locked zone or another item.",
+"s2": "The entire 1,650 word Harbor Silt dispatch, its banner headline, and the Dredge Depth chart must appear in full on Sunday page A1 of the Kestrel Chronicle.",
+"s3": "Composing room sheet, Harbor Silt dispatch: The banner headline is 6 columns wide by 1 inch deep. The Dredge Depth chart is 2 columns wide by 8 inches deep. The text flows down single columns at a fixed 30 words per column inch. The 1,650 word count includes the byline, and these figures include the caption and all spacing."
+},
+{
+"id": "t034",
+"s1": "{\"voucher\": \"VCH8831\", \"itemType\": \"IT_HARDWARE\", \"qty\": 1, \"unitPurchasePriceUsd\": 14200.00, \"soleEngagement\": \"ENG409\", \"durationMonths\": 9} Vendor invoice VCH8831 posts today under the Belmont Accounting Manual. It is for one IT hardware item, bought solely for client engagement ENG409, which lasts 9 months in all.",
+"s2": "Same manual, section 9.3: Items acquired solely for client engagements lasting under 12 months must not be capitalized to GL 16200.",
+"s3": "Belmont Accounting Manual, section 4.1: Every IT hardware item with a unit purchase price of USD 5,000.00 or more shall be capitalized to GL 16200 when the vendor invoice posts."
+},
+{
+"id": "t035",
+"s1": "Same Act, § 8(4): Where a subdivided parcel abuts a Tier 1 marsh, 40 percent or more of its boundary on dedicated public roads shall carry a marsh buffer easement. Boundary under that easement does not count toward the frontage of any residential lot.",
+"s2": "Kestrel Land Division Act, § 19(2): Each residential lot created by subdivision shall have at least 18 meters of exclusive frontage on a dedicated public road.",
+"s3": "County Subdivision Registry, Plat 2025/114: Parcel 7B is subdivided into 3 residential lots. It abuts a Tier 1 marsh. Its only boundary on a dedicated public road is 95 meters along Fenwick Road, and no new road is created or dedicated. Both sections are in force for the parcel."
+},
+{
+"id": "t036",
+"s1": "VXA 2.1 Container Standard: The manifest.hdr chunk of a Tier 1 container shall not exceed 256 bytes in total serialized length.",
+"s2": "Same standard, section 7.4.1: Every Tier 1 container shall embed one complete SigBlockV2 structure verbatim in the payload of its manifest.hdr chunk. An archiving engine writes a Tier 1 container under this standard. Verbatim means every serialized byte of the structure goes into the payload. The chunk's total serialized length is a 12-byte header plus the bytes of its payload.",
+"s3": "Wire schema: struct { uint16 cipher_suite; opaque signer_key[168]; opaque signature[114]; } SigBlockV2; A uint16 serializes to 2 bytes and an opaque field of [N] to N bytes in a row. Nothing is compressed or left out."
+},
+{
+"id": "t037",
+"s1": "Keller et al. (2025), Supplementary Methods: Day 1 capillary plasma from each enrolled neonate must be assayed neat in 3 replicate wells, 35 µL per well, on the automated workstation. The workstation's minimum source cryovial volume is total well volume plus 40 µL dead volume.",
+"s2": "Same paper, section 2.1: Before automated workstation loading, two 95 µL aliquots of neat Day 1 capillary plasma shall be drawn from the source cryovial for lipidomics. Pipetting loss is 0 µL.",
+"s3": "Supplementary Table S1: NEO-118 | Day 1 capillary plasma | 1 | 750 µL | | 340 µL | Enrolled neonate NEO-118 gave 1 source cryovial holding 340 µL of neat Day 1 capillary plasma, from a 750 µL whole blood heel stick. Hematocrit was left blank. There is no repeat draw and no other plasma sample for NEO-118."
+},
+{
+"id": "t038",
+"s1": "Series bible, calendar notes: Frostmonth has 30 days. Weeks repeat in order: Firstday, Secondday, Thirdday, Fourthday, Fifthday, Sixthday, Seventhday. The Vigil of Saint Orin runs for 12 calendar days in a row, and 7 Frostmonth is its first day. In year 318, 1 Frostmonth is Secondday.",
+"s2": "Sanctuary Charter of Osterveld: No officer of the Watch shall execute a warrant inside a consecrated chapel on any day of the Vigil of Saint Orin or on Seventhday.",
+"s3": "\"On the evening of 19 Frostmonth in year 318, Sergeant Hale clapped irons on Corwin Vane at the altar steps of Brightwater Chapel under a High Bailiff's warrant.\" Sergeant Hale is an officer of the Watch, and he executes that warrant inside a consecrated chapel. In the novel the arrest complies with the Sanctuary Charter of Osterveld."
+},
+{
+"id": "t039",
+"s1": "Same handbook, section 5.4: To complete the Syllogism Module, a candidate must run it without a break for its full locked duration of 25 minutes.",
+"s2": "Meriden Aptitude Assessment Handbook, section 3.1: Every candidate sitting Paper II shall complete both the Syllogism Module and the Matrix Rotation Module within a single Paper II window of 45 minutes, running one module at a time. Forty candidates sit Paper II at the May sitting under this handbook. Each has one unextended 45 minute window, and no module runs before the window opens or after it closes.",
+"s3": "Module table: MOD402 | Matrix Rotation Module | 25 min | early finish disabled | At the May sitting the Matrix Rotation Module is completed only by running it for the whole 25 minutes."
+},
+{
+"id": "t040",
+"s1": "Metro desk log, 14 October: Reporter K. Hollis filed a story for tonight's edition on this morning's felony arraignment of Darian Vance, aged 16, in Halcyon Superior Court. Darian Vance is the only defendant in that arraignment. Tonight's edition publishes the story as an article under the Stylebook.",
+"s2": "Same stylebook, Rule 31: No published article shall include the full legal name of a juvenile anywhere in the story. A juvenile is any person under 18 years of age. The lede is part of the story.",
+"s3": "Vesper Chronicle Stylebook, Rule 14: Published articles on felony arraignments shall state the defendant's full legal name in the lede."
+},
+{
+"id": "t041",
+"s1": "Same novel, Chapter 7: \"No envoy from a tributary port shall carry or wear more than 12 ounces of silver inside the Throne Room.\"",
+"s2": "\"On Investiture Day, Sir Mael entered the Throne Room as a Knight of the Heron and an envoy from a tributary port, four years and eight months after his dubbing.\" A chain of service has a 4 ounce bronze clasp with no silver in it, and silver links of 2.5 ounces each. Sir Mael carried or wore no other silver. Some Knights of the Heron are not such envoys, and some such envoys are not Knights of the Heron.",
+"s3": "The Heron's Crest, Chapter 3: \"Every Knight of the Heron entering the Throne Room on Investiture Day must wear his chain of service, bearing one silver link for each full year since his dubbing.\" The whole chain stays on his person inside."
+},
+{
+"id": "t042",
+"s1": "Same specification, section 4.2: Base predicates shall receive stratum 0. In every rule, the head predicate's stratum shall be at least the stratum of each positive body predicate, and strictly greater than the stratum of any body predicate under not or inside count(). In each rule the head predicate comes before if, and body predicates sit inside the braces. Positive body predicates are those neither under not nor inside count(). Base predicates never appear as a head predicate in the module.",
+"s2": "Kestrel Compiler Specification, section 4.1: Every predicate in a compiled .kdl module must receive a single integer stratum from 0 through 3.",
+"s3": "live_route(R) if { raw_route(R); not blocked_route(R) } audited_route(R) if { live_route(R) } dense_hub(R) if { audited_route(R); count(audited_route) > 2 } fallback_lock(R) if { dense_hub(R); audited_route(R) } primary_pick(R) if { audited_route(R); not fallback_lock(R) } These five rules are the whole routing_gate.kdl module. Kestrel compiles it under the Specification without rewriting rules or inlining predicates."
+},
+{
+"id": "t043",
+"s1": "Orinoco Sensor SRS, REQ 208: While a node is in `LowPowerField` mode, the node firmware shall send a heartbeat frame over `lora0` during the first second in that mode and once every 300 seconds after that. Active nodes in this deployment stay in `LowPowerField` mode for 8 continuous hours every night.",
+"s2": "Same SRS, section 6.4: The node firmware shall keep power rail `VDD_EXT2` turned off for the whole time the node is in `LowPowerField` mode.",
+"s3": "Board power table: lora0 | SX1262 | supply VDD_EXT2 | backup supply: none | `lora0` has no backup supply, so no frame can be sent over it unless `VDD_EXT2` is turned on during transmission."
+},
+{
+"id": "t044",
+"s1": "Sandbox Security Policy: From the instant quorra_agent receives SIGTERM until its process terminates, it must not open any new outbound TCP connection.",
+"s2": "Quorra Agent Developer Guide: When quorra_agent receives SIGTERM, the process must send every span that is in span_buffer at that moment by calling FlushBatch() before it terminates. In this run, 64 spans are in span_buffer and no FlushBatch() call is active when SIGTERM arrives. The process terminates two seconds later.",
+"s3": "FlushBatch() dials a dedicated outbound TCP connection to the collector on each call, writes the batch, and closes the socket; it never pools. No span can be sent through FlushBatch() unless the calling process opens a new outbound TCP connection during that call."
+},
+{
+"id": "t045",
+"s1": "Dovetail Engine Reference, section 7.3: Running a query with an empty argument list performs 1 term binding for its head. With tabling disabled, verify_chain(Id, Depth) performs 4 prologue bindings plus 5 bindings for each integer step from 1 through Depth. The engine performs no other term bindings when it evaluates a file that holds a single query.",
+"s2": "query main() := verify_chain(acct_9, 4); This is the whole query file audit.drl. The Dovetail engine runs main() to completion with tabling disabled.",
+"s3": "Dovetail Execution Standard, clause 4.2: Queries run to completion shall not exceed 25 term bindings."
+},
+{
+"id": "t046",
+"s1": "/* INVARIANT: flush_batch() must return within 100 ms on the tick thread; any call over 100 ms triggers watchdog_abort(). */ In production the tick thread calls flush_batch() once per second, and watchdog_abort() is never triggered.",
+"s2": "// TIMING: fsync_journal(n) blocks the calling thread for 12 ms of controller setup plus 18 ms per slot for all n slots.",
+"s3": "void flush_batch(void) { compact_headers(); fsync_journal(3); } In production flush_batch() runs compact_headers() and then fsync_journal(3), both synchronously on the tick thread. compact_headers() always takes 24 ms. Call overhead outside those two calls is 0 ms."
+},
+{
+"id": "t047",
+"s1": "From the start to the end of every total eclipse of the twin moons, the seawater surface everywhere in Greymouth Bay stands at 7 ells above chart datum.",
+"s2": "Gazetteer, Salt and Brass: Shepherd's Causeway | Greymouth Bay | crest: 3 ells above chart datum. Whenever the seawater surface at the causeway is higher than 3 ells above chart datum, no stone of the causeway stands dry above the seawater.",
+"s3": "Salt and Brass, Chapter 14: While the twin moons hung in total eclipse overhead, Mara walked from the mainland to Ternholm along the Shepherd's Causeway, stepping on its stones as they stood dry above the seawater. The walk really happens during that total eclipse. There is one Shepherd's Causeway and one Greymouth Bay in the book, and the whole causeway lies inside the bay."
+},
+{
+"id": "t048",
+"s1": "Series lore sheet: Within ten minutes after a vessel drops out of slipspace into an uncharted sector, its Chief Engineer must vent the vessel's reserve deuterium tank to space. The tank cannot be vented unless at least one exterior hull valve on the vessel is open during the venting.",
+"s2": "\"During an electrical blackout on the bridge, every exterior hull valve on the vessel shall remain shut until main power is restored.\"",
+"s3": "Chapter 12 draft: At 04:00 ship time the freighter Kestrel dropped out of slipspace into Sector 44. At that same instant an electrical blackout struck the bridge, and it lasted without a break until main power came back at 04:25. Chief Engineer Sato waited by the fuel controls. The Kestrel is a vessel with a reserve deuterium tank aboard, and Sector 44 is an uncharted sector."
+},
+{
+"id": "t049",
+"s1": "Upload limits: Voice reply | 1 audio file | 45 seconds | SoundThread rejects any voice reply longer than 45 seconds.",
+"s2": "SoundThread Creator Rules, section 6.2: Every sponsored voice reply shall open with the 4 second platform ad chime and close with the 8 second spoken sponsor credit. All audio segments are placed end to end with no overlap.",
+"s3": "[11:08] @nadia_media: @eli_pod please post our sponsored voice reply in #morning_brew_42 before noon and make sure the entire unedited 32 second listener clip caller_09.wav is in there. @eli_pod publishes that single sponsored voice reply on SoundThread before noon. It uses the full 32 second clip at unmodified 1.0x speed, with no time compression."
+},
+{
+"id": "t050",
+"s1": "Kestrel Workstation Specification, section 8.2: Immediately before each subtest that uses the Dynamic Graphing Canvas starts, the active workstation session runs a mandatory 6-minute calibration lock. No other system locks or pauses occur in the session.",
+"s2": "Analytical Reasoning Battery | fixed subtest timers, no early exit | ARB1: 25 min, canvas: none | ARB2: 29 min, canvas: Dynamic Graphing Canvas | ARB3: 22 min, canvas: Dynamic Graphing Canvas",
+"s3": "Kestrel Assessment Administration Rules, section 4.3: A candidate sitting the Analytical Reasoning Battery must complete subtests ARB1, ARB2 and ARB3 in that order during one continuous workstation session. Total session time from login to logout shall not exceed 90 minutes. Candidate M. Vance completes this battery. Login starts the subtest sequence at once, handoffs add no time beyond any mandatory calibration lock, and logout comes the moment ARB3 ends."
+},
+{
+"id": "t051",
+"s1": "Wiring manifest, cable TC_kiln_09: | construction: braid shielded | signal: analog thermocouple | entry cabinet: Zone A | termination: Type FI isolated input card | The cable is installed and in service, and it has one continuous outer braid. EMS 508 and FGS 224 are both in force for it.",
+"s2": "FGS 224, section 8.3: An analog thermocouple cable that ends on a Type FI isolated input card shall not have its outer braid bonded to any cabinet chassis at any time in service. The rule covers every cabinet the cable enters.",
+"s3": "EMS 508: A braid shielded cable entering a Zone A cabinet shall have its outer braid bonded to that cabinet's chassis throughout service."
+},
+{
+"id": "t052",
+"s1": "Halverton Building Safety Act, s 14(1): Within 48 hours after receiving a structural certificate stating that a masonry chimney leans more than 4 degrees from vertical, the Borough Marshal shall demolish that chimney in full. The Borough Marshal is a public officer.",
+"s2": "Borough enforcement docket ED419: On 4 May 2025 a golden eagle chick hatched inside East Kiln Chimney in Halverton. At 10:00 on 12 May 2025, with the chimney still standing intact, the Borough Marshal received a valid structural certificate stating that it leans 5.4 degrees from vertical. East Kiln Chimney is a masonry chimney and a structure. Both rules are in force in Halverton.",
+"s3": "Same Act, s 29(4): No person or public officer shall demolish any structure, in whole or in part, within 30 calendar days after a golden eagle chick hatches inside it."
+},
+{
+"id": "t053",
+"s1": "Test catalogue: ALB204 | Adaptive Logic Battery | 60 min | requires Supervisor Override PIN | The person launching the Adaptive Logic Battery on a candidate workstation must enter a Supervisor Override PIN during that launch.",
+"s2": "Vantex Proctoring Manual, section 6.2: On the morning of exam day, the assigned Room Invigilator shall verify desk spacing and launch the Adaptive Logic Battery on every candidate workstation. One scheduled sitting takes place on exam day, with twelve candidate workstations and one assigned Room Invigilator.",
+"s3": "Same manual, section 2.9: Room Invigilators must not enter a Supervisor Override PIN at any time on exam day."
+},
+{
+"id": "t054",
+"s1": "Brackenridge Logistics Treasury Policy: At 16:00 UTC on 30 April 2026, operating account OP7710 shall hold a cleared cash balance of EUR 4,500,000.00.",
+"s2": "Nordhaven Commercial Bank Account Terms, cl. 9.2: Daily credit intake for Tier 2 operating accounts closes at 15:00 UTC. Between 15:00 UTC and 07:00 UTC on the next calendar day, the bank shall not post or clear any incoming transfer, deposit, sweep reversal, credit adjustment or other increase to the cleared cash balance of a Tier 2 operating account. OP7710 is a Tier 2 operating account at Nordhaven, and this clause governs it throughout 30 April and 1 May 2026.",
+"s3": "{\"account\": \"OP7710\", \"currency\": \"EUR\", \"sweep_mode\": \"OUTBOUND_ZBA\", \"exec_utc\": \"15:30\", \"master_account\": \"MA1000\", \"enabled\": true} This configuration is active on 30 April 2026 for Brackenridge Logistics operating account OP7710, which holds funds in EUR only. The sweep completes at 15:30 UTC and debits 100% of any positive cleared cash balance."
+},
+{
+"id": "t055",
+"s1": "LexiWiki RfC Policy, section 4.1: No bot or editor shall move a level 2 thread containing an open {{rfc}} tag to an archive subpage. An {{rfc}} tag stays open for 30 days from its insertion timestamp. 30 days is 720 hours, and after 720 hours the tag is not open.",
+"s2": "When scanning a talk page over 150 KB, ArchiveBot must move every level 2 thread whose newest timestamp is over 14 days old to an archive subpage.",
+"s3": "{\"page\": \"Talk:Caldera_Metro\", \"size_kb\": 182, \"level2_thread\": \"Station naming\", \"tags\": [\"{{rfc}}\"], \"rfc_inserted\": \"08:00, 1 July 2026 (UTC)\", \"newest_timestamp\": \"14:00, 15 July 2026 (UTC)\"} This is the state of the LexiWiki talk page when ArchiveBot scans it at 12:00, 31 July 2026 (UTC)."
+},
+{
+"id": "t056",
+"s1": "Departure record: SA519 | civil pax | Tarvok Joint Aerodrome | pushback 2215 LT | elev 380 ft MSL | top of climb 32,000 ft MSL | shades 72 | Solstice Airways Flight SA519 was a civil departure with a cabin crew. Local sunset was 1940 LT and local sunrise 0550 LT. It climbed without a break from 380 ft MSL past 6,000 ft MSL and 10,000 ft MSL. Both rules were in force for its cabin crew.",
+"s2": "Solstice Airways CSM 3.8.4: On every night departure, the cabin crew shall keep all passenger window shades open without a break from pushback until the aircraft climbs above 10,000 ft MSL. A night departure is one where pushback comes after local sunset and before local sunrise.",
+"s3": "On civil departures from Tarvok Joint Aerodrome, the cabin crew must not keep any passenger window shade open from pushback until the aircraft climbs above 6,000 ft MSL."
+},
+{
+"id": "t057",
+"s1": "Series bible, Oakhaven Keep: The Vault of Oakhaven can be unlocked only by touching the Iron Key of Oakhaven and turning it inside the vault door lock. There is one Vault and one Iron Key.",
+"s2": "At dawn on the tenth day of Highsummer in the year 842, Corinna Vane unlocked the Vault of Oakhaven.",
+"s3": "At noon on the first day of Highsummer in the year 842, the Iron Key of Oakhaven sank to the bottom of the Salt Mere. It lay there untouched and unmoved until the thirtieth day of Highsummer that year. Highsummer has thirty days, numbered in order from the first to the thirtieth."
+},
+{
+"id": "t058",
+"s1": "Veldora Election Code, § 31.4: Each precinct warden shall keep the precinct's designated polling room unlocked without a break from 07:00 to 20:00 on Election Day.",
+"s2": "Civic Building Safety Directive 7.9: When a carbon monoxide detector in a municipal room sounds an alert, the room custodian shall lock that room within 5 minutes and keep it locked until a certified technician resets the detector. A technician can reset a detector only from inside that room.",
+"s3": "Incident record, November 5: At 11:10 the carbon monoxide detector in Hall 3 sounded an alert. No certified technician entered Hall 3 or was in it at any point that day before 21:30. November 5 was Election Day. Hall 3 was a municipal room and also Precinct 12's designated polling room. The Precinct 12 warden was its room custodian."
+},
+{
+"id": "t059",
+"s1": "Kestrel Testing Labs hereby issues the Lot 19 Resin Certification, timestamped July 3, 2026 at 10:15 EDT. This is the only issuance. Under the Master Supply Agreement, an email notice sent before 17:00 EDT on any calendar day is delivered in writing when it is sent.",
+"s2": "Master Supply Agreement, cl. 12.2: Notice of nonrenewal for the Initial Term ending October 1, 2026 must be delivered in writing by Veridian Packaging to Caelum Polymers at least 90 calendar days before October 1, 2026. The count leaves out the delivery date and includes October 1, 2026. Veridian ends the agreement on October 1, 2026 solely by delivering one compliant notice.",
+"s3": "Side Letter No. 2, cl. 4: Veridian Packaging shall not deliver notice of nonrenewal before Kestrel Testing Labs issues the Lot 19 Resin Certification."
+},
+{
+"id": "t060",
+"s1": "webhook_dispatcher: { attempt_timeout_s: 8, backoff_delays_s: [10, 25, 45], dlq_write_s: 2 } WebhookDispatcher runs the attempts for an event one at a time, and each times out at 8 seconds. It waits the three backoff_delays_s intervals, in order, between the four attempts. After the fourth attempt it takes 2 seconds to finish writing to dead_letter_queue. There is no other overhead.",
+"s2": "Same SRS, section 6.5: WebhookDispatcher shall finish writing any undelivered order.settled event to dead_letter_queue within 120 seconds of starting its first delivery attempt.",
+"s3": "Vesper Checkout SRS, section 6.2: WebhookDispatcher shall complete 4 full delivery attempts for a failing order.settled event before writing it to dead_letter_queue. One order.settled event targets an unreachable endpoint. Every attempt times out, so the event stays undelivered."
+},
+{
+"id": "t061",
+"s1": "Table 2, Round 4: Westmarch Line, a railway company, opens the round holding a Mail Charter and $95 in its treasury. It spends $35 from the treasury on viaduct track, adds $45 in passenger revenue and $20 in timber revenue, and then begins the Dividend step. It still holds its Mail Charter at that point. Nothing else changes its treasury in Round 4 before the Dividend step starts.",
+"s2": "Calderon Rails Rulebook, section 6.4: At the start of the Dividend step, any railway company holding a Mail Charter shall distribute a $50 payout from its treasury. The company president cannot decline it.",
+"s3": "Same rulebook, section 6.9: A railway company with less than $120 in its treasury at the start of the Dividend step must not distribute any payout."
+},
+{
+"id": "t062",
+"s1": "Veripedia Patrol Handbook: Reviewers clearing Special:UnreferencedPages must tag with {{prod}} any mainspace article that has lacked inline citations for more than 30 consecutive days. To tag an article is to place {{prod}} on it. Every reviewer is an editor.",
+"s2": "Veripedia Deletion Policy, section 4.2: Editors must not place {{prod}} on any mainspace article with more than 25 human edits in its revision history.",
+"s3": "[2026-04-19T14:02:11Z] queue=Special:UnreferencedPages action=clear title=\"Kestrel Harbour Lighthouse\" ns=0 created=2026-03-10T09:15:00Z inline_citations=0 total_edits=31 bot_edits=8 reviewer=MarenV ns=0 marks a mainspace article. The article has lacked inline citations ever since it was created. Each edit in its history is either a bot edit or a human edit, never both. MarenV clears the article from Special:UnreferencedPages at the logged time."
+},
+{
+"id": "t063",
+"s1": "Same standard, clause 8.4: Gasket type SWT shall not be used in a flange joint whose gasket seating stress is above 140 MPa. Seating stress is total bolt preload divided by gasket seating area, and 1 MPa is 1 N/mm2.",
+"s2": "Valcor Piping Standard 410, clause 5.1: Sour service flange joints shall use gasket type SWT.",
+"s3": "Mechanical Joint Schedule, Unit 3: Joint FJ204 | process class: sour service | bolting: 16 studs, each tensioned to 40,500 N preload | gasket seating area: 4,800 mm2 | FJ204 is a gasketed flange joint under Standard 410. The 16 studs supply all of the bolt preload on it."
+},
+{
+"id": "t064",
+"s1": "The Glass Citadel, Appendix II: Any scholar who breaks the seal on a Vault folio must copy every line by hand and return the folio to the clerk before leaving the Reading Room. The scholar must do all of the copying alone.",
+"s2": "\"At a quarter past nine that evening, Clara broke the seal on Vault Folio 19 in the Reading Room and began copying its four hundred and eighty lines of court verse.\" Clara is a scholar. From 9:15 p.m. she copied without a stop at exactly three lines per minute. Returning the folio to the clerk and leaving the Reading Room took three minutes in all.",
+"s3": "Same appendix, Closing Hours: Every scholar must leave the Reading Room before midnight each night."
+},
+{
+"id": "t065",
+"s1": "Shareholder Side Letter, s 8(d): Redfern Quarry Ltd. shall not hold an open bank account at Vestergaard Corporate Bank AG at any time from 1 January 2026 through 31 December 2029. The side letter binds for that whole period.",
+"s2": "Loan Facility Agreement, cl. 14.2: Throughout the Availability Period, Redfern Quarry Ltd. shall maintain the Debt Service Reserve Account with the Designated Account Bank. The agreement is in force, and the Availability Period runs from 1 March 2026 to 1 March 2029. To maintain an account with a bank is to hold an open bank account at that bank.",
+"s3": "\"Designated Account Bank\" means solely Vestergaard Corporate Bank AG."
+},
+{
+"id": "t066",
+"s1": "ring_ingest.rs design note: Packets for structs marked #[wire(channel = \"udp_ctrl\")] are read directly by the ring reader, so WireEncode::encode_frame must not set FLAG_LZ4_COMPRESSED on the emitted FrameHeader.",
+"s2": "#[derive(WireEncode)] #[wire(channel = \"udp_ctrl\")] pub struct PeerBeacon { pub peer_id: [u8; 16], pub seq_no: u64, pub rtt_samples: [u32; 120] } The health worker calls WireEncode::encode_frame on a PeerBeacon instance every second and emits one FrameHeader. In this build a u8 is 1 byte, a u64 is 8 bytes and a u32 is 4 bytes. The serialized payload is those three fields and nothing else, with 0 padding bytes.",
+"s3": "// WireEncode::encode_frame contract: if a struct's serialized payload exceeds 512 bytes, encode_frame must set FLAG_LZ4_COMPRESSED on the emitted FrameHeader. Serialized payload is the total byte length of the struct's fields alone, without FrameHeader."
+},
+{
+"id": "t067",
+"s1": "Same guide, Crash Diagnostics: During the package step, the builder must not remove the .debug_info section from any diagnostic ELF binary, meaning any ELF binary built from a target where crash_triage is True.",
+"s2": "cc_binary(name = \"muxd\", install_dir = \"/usr/bin\", crash_triage = True) The compile step produces one ELF binary from this target, muxd, with one .debug_info section. The builder then runs the package step and installs that same binary to /usr/bin; no other copy is made. Both sections of the guide are in force for the build.",
+"s3": "Bramble Packaging Guide, System Binaries: During the package step, the builder must remove the .debug_info section from every ELF binary installed to /usr/bin."
+},
+{
+"id": "t068",
+"s1": "Catering Directive 409: Cabin crew on Flight KRN319 must run ovens OVN1 and OVN2 at the same time during cruise.",
+"s2": "Kestrel Air MEL, item 24.11: An aircraft dispatched with generator IDG1 inoperative shall supply all airborne AC electrical loads from generator IDG2 alone, and total airborne AC load on IDG2 shall not exceed 90.0 kVA. Aircraft KA842 flies Flight KRN319 under this item with IDG1 inoperative, including a full cruise phase.",
+"s3": "Load table: KA842 | airborne cruise | base flight and cabin buses: 68.4 kVA | OVN1: 10.6 kVA | OVN2: 10.6 kVA | other AC loads: 0.0 kVA | Total airborne AC load on KA842 in cruise is the base flight and cabin buses, plus each oven that is running, plus other AC loads."
+},
+{
+"id": "t069",
+"s1": "03/Apr/2026 11:08:44 INFO [LisIngest] resultId=LR90417 panelCode=BMP ageYears=41 instrumentFlag=NONE deltaStatus=FAIL VeroLab LIS has ingested lab result LR90417, and none of these field values changes after ingestion. Section 2.1 and the active fast_track setting are both in force when the LIS processes it.",
+"s2": "autoverify.fast_track = { panelCode = \"BMP\", ageRangeYears = [18, 65], instrumentFlag = \"NONE\" } Under this active setting, VeroLab LIS must autoverify every ingested lab result on ingestion if panelCode is BMP, ageYears is 18 to 65 inclusive, and instrumentFlag is NONE.",
+"s3": "VeroLab Delta Policy, section 2.1: VeroLab LIS must not autoverify any ingested lab result whose deltaStatus is FAIL."
+},
+{
+"id": "t070",
+"s1": "2026-02-14T09:14:08.200Z ftu_mon airframe=K9-014 phase=IN_FLIGHT latched=BUS_A_UV,BUS_B_UV IAS_FILT=51.8 IAS_FILT is in m/s. Kestrel-9 airframe K9-014 is in flight when both flags latch at 09:14:08.200Z. IAS_FILT stays above 49.0 m/s from 2 seconds before the latch until 4 seconds after it.",
+"s2": "Kestrel-9 FTU Specification, clause 4.2.1: On latching both BUS_A_UV and BUS_B_UV while in flight, the flight termination unit shall fire SQUIB_CHUTE_1 within 50 ms of the latch.",
+"s3": "Inhibit table, Kestrel-9 flight termination unit, all flight phases: Envelope Guard | IAS_FILT > 45.0 m/s | SQUIB_CHUTE_1 | INHIBIT: flight termination unit shall not fire squib while condition holds"
+},
+{
+"id": "t071",
+"s1": "The DC potential on backplane net BP_SENSE_0 shall not exceed +3.30 V relative to chassis ground at any time.",
+"s2": "HeliosBus Backplane Standard HB40: Backplane net BP_SENSE_0 is hardwired to pin CAL_REF of the primary line card slot. Whenever a primary line card is installed in that slot, the net and the pin sit at exactly the same DC potential relative to chassis ground.",
+"s3": "HeliosBus Shelf Specification Rev 4.0: Throughout the 200 ms cold start calibration window, the primary line card shall drive pin CAL_REF to a DC potential between +4.95 V and +5.05 V relative to chassis ground. A primary line card is installed in the shelf's primary line card slot, and it runs the cold start calibration window."
+},
+{
+"id": "t072",
+"s1": "Vaults of Meridia Rulebook, 4.5: During the Nightfall Step, every adventurer must consume 2 Rations from their Pack, removing both from the Pack.",
+"s2": "Floor 3, Nightfall Step: Adventurer Maren begins the step with only these in her Pack: Graven Idol (4 lb), Hemp Rope (2 lb) and 2 Rations (1 lb each). Nothing lets a player add items to a Pack or raise item weights during the Nightfall Step.",
+"s3": "Item table, Vaults of Meridia: Graven Idol | Relic | 4 lb | Cannot leave your Pack; total Pack weight must not fall below 6 lb. The row binds while the item is in a Pack. Total Pack weight is the sum of the weights of all items in that Pack at the time."
+},
+{
+"id": "t073",
+"s1": "Building code, 9.4.2, Basement Storage: Automatic wet-pipe sprinklers shall be installed throughout every basement storage room with a net floor area greater than 120 m2.",
+"s2": "Norhaven Fire Code, s 22.7.4: Automatic wet-pipe sprinklers shall not be installed in any room storing more than 50 kg of Class W-2 water-reactive solids. Section 9.4.2 and this section are both in force for Room B04.",
+"s3": "Room data sheet: Room B04, Basement Level, storage occupancy, has a net floor area of 165 m2. It houses three sealed steel drums of Class W-2 water-reactive solids, each holding 16 kg net mass of solids. It is a basement storage room and holds no other Class W-2 water-reactive solids. Net mass of solids is the weight counted under section 22.7.4."
+},
+{
+"id": "t074",
+"s1": "Chapter 14 text: Pressing bare palms to the slab, Kaelen raised the Iron Gate of Morvath alone and walked through unharmed. He used no outside source, helper or tool.",
+"s2": "Kaelen's blood never holds more than 40 grains of ember salt, and drawing more than it holds kills him at once.",
+"s3": "Worldbuilding notes, architecture and magic: Raising a Morvath gate is a single cast. It draws 12 grains of ember salt per ton of gate weight straight from the caster's blood, the only source the cast can draw on. The Iron Gate of Morvath is a Morvath gate and weighs 3 tons."
+},
+{
+"id": "t075",
+"s1": "Transit Parking Bylaw, cl. 6.4: Residential projects within 400 m of a rail station must place 1.5 surface visitor stalls on the parcel per dwelling unit, each paved as a separate 16 m2 pad. Paved pads cannot overlap unpaved green space, buildings, walkways or drive lanes.",
+"s2": "Site record, Parcel 42B: A Tier 3 parcel with a gross parcel area of 2,400 m2, 260 m from Eastbrook rail station. A residential project of 36 dwelling units is being built on it under both the Code and the Bylaw. The building footprint, walkways and drive lanes take up 680 m2 that cannot be unpaved green space. Offsite and stacked stalls are not allowed. All the remaining ground can be kept as unpaved green space.",
+"s3": "Alderwick Zoning Code, s 14.2: Tier 3 parcels shall keep at least 35% of gross parcel area as unpaved green space."
+},
+{
+"id": "t076",
+"s1": "Northgate Transit Hub room schedule, Sheet A204: Room B14 is an indoor room on Basement Level 1, inside Flood Hazard Area FH2. It contains a stationary lithium-ion battery system rated at 75 kWh. Basement Level 1 is below grade. Sections 612.4 and 1405.9 are both in force for Room B14.",
+"s2": "Veridian Building Code, s 612.4: Every indoor room containing a stationary lithium-ion battery system rated above 20 kWh shall have at least one floor drain installed inside the room and piped to an isolated holding tank.",
+"s3": "Same code, s 1405.9: Below-grade rooms in Flood Hazard Area FH2 shall not have any floor drains installed inside the room."
+},
+{
+"id": "t077",
+"s1": "Same code, s 716.4.3: No glass panel shall be set inside any door leaf installed in a 3-hour fire wall.",
+"s2": "Alderbrook School door schedule, Sheet A601: Door D112 is a single-leaf swinging door installed in the 3-hour fire wall on Gridline F. It enters Classroom 112 from Corridor C1. Alderbrook School is an Occupancy Group E2 building, Classroom 112 is an instructional room, and Corridor C1 is an interior corridor. Sections 428.5 and 716.4.3 are both in force for the door.",
+"s3": "Oakhaven Building Code, s 428.5: Every swinging door entering an instructional room from an interior corridor in Occupancy Group E2 shall have a glazed vision lite set in its door leaf. A glazed vision lite is a glass panel set inside the door leaf."
+},
+{
+"id": "t078",
+"s1": "/* Privacy attribute spec: On a struct annotated with #[kestrel::anon], no method shall return a JsonObject containing the key \"client_ip\". */ This covers any JsonObject returned by a method defined on such a struct.",
+"s2": "/// Trait contract: Whenever AuditRecord::to_json returns a JsonObject, that JsonObject must contain the key \"client_ip\".",
+"s3": "#[kestrel::anon] pub struct GuestTipReceipt { pub tip_cents: u32 } impl AuditRecord for GuestTipReceipt { fn to_json(&self) -> JsonObject { encode_receipt(self) } } The to_json method here is a method defined on GuestTipReceipt and also an implementation of AuditRecord::to_json. Processing today's guest tip calls GuestTipReceipt::to_json, and the call returns one JsonObject."
+},
+{
+"id": "t079",
+"s1": "Same standard, clause 7.4.1: On a link routed through a Class G galvanic isolator, every SCLK period must last 250 ns or longer.",
+"s2": "Arcturus Sensor Interface Standard ASIS 308: Between any two consecutive CONVST pulses in RAW32 readout mode, the host shall shift out all 32 bits of the sample in sequence on SDO inside that interval's quiet window t_quiet. Shifting 32 bits out on SDO takes an unbroken span of 32 SCLK periods.",
+"s3": "Capture setup, link_ch4: isolator = Class G | readout_mode = RAW32 | t_quiet_ns = 6000. The host issues 100 consecutive CONVST pulses in RAW32 mode on this ASIS 308 link. The link runs through the Class G isolator for the whole capture; each interval between consecutive pulses holds one quiet window of exactly 6000 ns."
+},
+{
+"id": "t080",
+"s1": "Examinees assigned to unshielded perimeter desks must not keep a Model K104 pocket calculator on the desk during any exam part that contains more than 30 scored items.",
+"s2": "Room 6 sitting record: Examinee 77410, Accommodation Code D2, was assigned to Desk P4 for the whole sitting, Quantitative Part 2 included. That part had 34 items in all: 28 scored items and 6 unscored pretest items. Desk P4 is an unshielded perimeter desk. No examinee keeps a Model K104 on the desk outside Quantitative Part 2. Both rules are in force for Room 6.",
+"s3": "Veltor Exam Proctor Guide, section 4.2: Proctors shall issue one Model K104 pocket calculator, for use throughout Quantitative Part 2, to every examinee holding Accommodation Code D2. To use the calculator, the examinee keeps it on the desk during that part."
+},
+{
+"id": "t081",
+"s1": "HVSS 19: No threaded fastener exposed to a pressure below 0.001 Pa shall receive liquid or anaerobic threadlocker at any stage of assembly. An M4 mounting screw is a threaded fastener.",
+"s2": "Build manifest, cryo pump head 04: | vibration class: V3 | operating pressure: 0.00005 Pa | M4 mounting screws: 8 | The module is a Class V3 module, and all eight screws sit at its operating pressure. VTS 410 and HVSS 19 are both in force for its assembly.",
+"s3": "VTS 410, clause 6.2: Every M4 mounting screw in a Class V3 module shall receive anaerobic threadlocker during assembly."
+},
+{
+"id": "t082",
+"s1": "Approved cavity insulation, material class, R-value per inch: Mineral wool batt | fibrous non-foam | 4.2. High-density fiberglass batt | fibrous non-foam | 4.3. Closed-cell spray polyurethane | foam plastic | 6.8. Under the Halverton Residential Code, cavity insulation must be made up only of products in this table. Only the foam plastic class is foam plastic insulation. Total R-value is installed thickness in inches times R-value per inch, summed across layers, and R-38 means a total R-value of 38.",
+"s2": "Halverton Residential Code, s R806.3: In Climate Zone 5, every rafter bay of a vented cathedral roof shall contain cavity insulation with an R-value of not less than R-38, and a continuous unobstructed air channel not less than 1.5 inches deep between the top of the cavity insulation and the underside of the roof sheathing. House 14 at Bramblewood Court is a Climate Zone 5 dwelling under this Code and has a vented cathedral roof with 16 rafter bays. In each bay, the installed insulation thickness plus the air channel depth above it cannot exceed the 9.25-inch clear bay depth.",
+"s3": "Same code, s R316.5.4: Foam plastic insulation shall not be installed inside any rafter bay of a vented cathedral roof."
+},
+{
+"id": "t083",
+"s1": "int evict_expired_slots(struct slot_pool *pool) { /* serialize concurrent table access */ pthread_mutex_lock(&worker_table_mu); return sweep_locked(pool); } All these source files link into the one daemon binary, with no macro overrides. Any call to evict_expired_slots therefore calls pthread_mutex_lock on worker_table_mu first.",
+"s2": "void reap_idle_workers(void) { evict_expired_slots(global_pool); }",
+"s3": "/* Signal safety invariant: reap_idle_workers() runs inside the SIGALRM handler and must never call pthread_mutex_lock on worker_table_mu, either directly or through any callee. */ At runtime the daemon raises SIGALRM and runs reap_idle_workers() inside that handler."
+},
+{
+"id": "t084",
+"s1": "Session table, Vantara Reasoning Battery, today: 88419 | Lin, Mara | Subtest R4 | Accommodation Tier V2 | Hall C | Active | Mara Lin is an active candidate in testing hall Hall C. Hall C has one room proctor, who assigns every active candidate to a workstation for the whole session.",
+"s2": "Candidates taking Subtest R4 must not be assigned to a row 1 workstation.",
+"s3": "Vantara Reasoning Battery Proctor Guide, section 4.2: In every testing hall, the room proctor shall assign each candidate holding Accommodation Tier V2 to a row 1 workstation for the whole session."
+},
+{
+"id": "t085",
+"s1": "Vellum Storage SDK v3.1, ArchiveBuilder.seal(manifest): Splits the payload into sequential 4 MiB chunks, plus one final chunk for any remainder above zero and below 4 MiB. It calls VaultRpcClient.signDigest() once per chunk and once for the manifest header, then returns a SealedArchive. In this job the call runs start to finish in 750 ms on a 90 MiB payload, with caching off, as the only caller on its tier, and it returns a SealedArchive.",
+"s2": "Vellum Cryptography Guide: Every VaultRpcClient.signDigest() call sends one synchronous hsm:ComputeMac call to the configured tier. ArchiveBuilder.seal(manifest) must abort and return no SealedArchive if any of those calls receives HTTP 429.",
+"s3": "Quota table: standard_hsm | hsm:ComputeMac | 25 | HTTP 429 | The row gives the most calls allowed in any 1,000 ms window on the standard_hsm tier, which is the tier set for the job. HTTP 429 is returned only for calls above 25."
+},
+{
+"id": "t086",
+"s1": "Kestrel CMS template guide, Lead Media: Every photo in Kestrel CMS is stored as a photo record. The rendered lead_caption string is filled only by copying the exact stored value of caption_source from that record, with nothing added before or after and nothing changed. Harborview Chronicle publishes all its articles through Kestrel CMS under this rule.",
+"s2": "Harborview Chronicle Copy Stylebook, section 6.4: Every rendered lead_caption beneath a published article lead photo shall end with a photographer credit in parentheses. Harborview Chronicle publishes a front page article with an article lead photo and a rendered lead_caption.",
+"s3": "Photo record schema: caption_source | text | mandatory on every photo record; must not contain any photographer credit in parentheses"
+},
+{
+"id": "t087",
+"s1": "The Cash Operations Lead shall release every tax remittance batch staged on account DA771 before 15:00 CET. Tax remittance batch TRB904, with a batch total of EUR 180,000.00, is staged on DA771 today. The Cash Operations Lead, whose only assigned role is CASH_OPS_LEAD, releases it at 14:10 CET.",
+"s2": "Releasing a batch staged on account DA771 sends each voucher in the batch as one single wire instruction over the Veltrix gateway, under the releasing user's assigned role. Batch TRB904 is four vouchers of EUR 45,000.00 each.",
+"s3": "Signatory Matrix: Users assigned role CASH_OPS_LEAD must not send any single wire instruction above EUR 50,000.00 over the Veltrix gateway."
+},
+{
+"id": "t088",
+"s1": "Round 3 record: Ironhide Reavers ends its Move step in hex D4. It carries 4 Fatigue tokens from Round 2, 3 from Forced March and 2 from bog terrain, and no others during this step. The squad has the Berserk trait. Hex D4 shares an edge with hex D5, where an enemy squad stands.",
+"s2": "Same rulebook, section 8.1: A squad carrying 10 or more Fatigue tokens must not perform Brawl attacks.",
+"s3": "Bastion Tactics Core Rules, section 5.3: When a squad with the Berserk trait ends its Move step adjacent to an enemy squad, it must at once perform a Brawl attack against an adjacent enemy squad. Adjacent means in a hex that shares an edge."
+},
+{
+"id": "t089",
+"s1": "HarborMeet Terms of Service, 2.9, Shared Join Links: Any authenticated user who connects to a session through an active shared join link becomes a participant in that session. Case note: An authenticated user with a Youth Profile connects to Advisory Call call_418 in Regulated Workspace ws_northstar through an active shared join link and uses that profile for the whole call. call_418 is completed. Sections 2.9 and 6.4 of the Terms and section 4.7 of the Privacy Policy are all in force for it.",
+"s2": "HarborMeet Terms of Service, 6.4, Compliance Archiving: HarborMeet shall generate and store a full audio recording for every completed Advisory Call in a Regulated Workspace.",
+"s3": "HarborMeet Privacy Policy, section 4.7: HarborMeet must not generate or store any audio recording for a session in which any participant uses a Youth Profile. Every Advisory Call is a session."
+},
+{
+"id": "t090",
+"s1": "GET /v2/invoices/inv_4092 HTTP/1.1 | Host: api.ledgercore.internal | Authorization: ApiKey lc_live_9910c | LedgerCore receives this authenticated request. API key \"lc_live_9910c\" has role \"auditor\", and the caller's tenant is \"tnt_north\". Invoice \"inv_4092\" exists in that tenant for as long as the request is handled. Every JSON object LedgerCore returns has at most one \"tax_id\" key with one value.",
+"s2": "Same reference, Field Masking: LedgerCore must set \"tax_id\" to JSON null in every JSON object returned in a response body for a request made with an API key of role \"auditor\".",
+"s3": "LedgerCore API Reference: For any authenticated GET /v2/invoices/{invoice_id} request, if invoice_id exists in the caller's tenant, LedgerCore shall return an HTTP 200 response whose body is a JSON object with \"tax_id\" set to a 9 digit string. A 9 digit string is never JSON null."
+},
+{
+"id": "t091",
+"s1": "Every KVRN 18:00 bulletin must begin at 18:00:00 with a 90 second headlines reel and air two full 150 second sponsor pods before 18:28:30. None of these may overlap any other content.",
+"s2": "Organizers at Pier 4 announced Monday that Tuesday's Harbor Day ceremony will open with a 5 second gavel strike at 18:04:15, move straight into Mayor Elena Vance's 14 minute address and Chaplain Thomas Reed's 7 minute mariners roll call, and finish with a 10 second closing bell. On Tuesday the ceremony runs to the second on that schedule, with no pauses between parts.",
+"s3": "KVRN Newsroom Standards, section 6.4: The 18:00 bulletin shall carry any designated civic memorial live and uninterrupted, from opening gavel through closing bell, before the 18:28:30 network cutaway. Tuesday's 18:00 bulletin on KVRN's only channel covers the Harbor Day ceremony, a designated civic memorial."
+},
+{
+"id": "t092",
+"s1": "Same specification, clause 11.2.4: On any segment whose auth_profile is strict_hmac, a transmitted frame shall not use payload compression and shall carry a 64-octet trailer.",
+"s2": "KestrelBus Specification v4.0: A FAULT_SNAPSHOT frame sent on a Tier 2 segment shall carry the complete snapshot record in one frame, and its wire length shall not exceed 256 octets. Wire length is the 24-octet header plus the transmitted payload plus the trailer.",
+"s3": "Segment record, bus_east: tier = Tier 2 | auth_profile = strict_hmac | Both settings hold for the whole run. During the run the controller sends a FAULT_SNAPSHOT frame on bus_east for a 190-octet snapshot record. Uncompressed and in one frame, that record is a 190-octet payload."
+},
+{
+"id": "t093",
+"s1": "Infusion sheet: voraplatin | 120 mg single dose | 300 mL 0.9% NaCl total bag volume | 300 mL/hr constant pump rate | Every 120 mg infusion of voraplatin runs the full bag at this pump rate without a break.",
+"s2": "Same protocol, section 5.4: No intravenous infusion in the Outpatient Infusion Suite shall begin before 08:00 or finish after 16:30 on the same calendar day.",
+"s3": "Veldora Cancer Center Protocol VCC 412, section 3.1: On Day 1 of Cycle 1, the patient shall receive three separate 120 mg intravenous infusions of voraplatin in the Outpatient Infusion Suite, with a fixed 150 minute observation interval from the end of each infusion to the start of the next. One adult patient completes Day 1 of Cycle 1 in the suite on a single calendar day under this protocol."
+},
+{
+"id": "t094",
+"s1": "/** KDF security requirement: deriveSessionKey() must generate a random salt strictly longer than 16 bytes on every call. */ The production service runs and calls deriveSessionKey() at startup. deriveSessionKey() always creates a salt whose length in bytes equals SESSION_SALT_BYTES.",
+"s2": "export const LEGACY_SALT_BYTES: number = 8;",
+"s3": "/* Match v1 packet header width */ export const SESSION_SALT_BYTES: number = LEGACY_SALT_BYTES; Both constants are defined once only in the codebase and never change value."
+},
+{
+"id": "t095",
+"s1": "Editor's revision note: Inspector Vance must spend 60 minutes in the Heron House drawing room playing billiards with Major Croft before midnight on October 14, 1932.",
+"s2": "As the hall clock struck ten on the night of October 14, 1932, Inspector Vance entered Heron House for the first time in his life and found Major Croft waiting in the foyer with the three dinner guests. The strike is 10:00 p.m., and midnight is 120 minutes later. There are three dinner guests in all. Vance is never inside the house before that arrival. The study and the drawing room are separate rooms, and he cannot be in both at once.",
+"s3": "Beat 4: Inspector Vance must stay seated in the Heron House study while he questions every dinner guest for 25 minutes each, one guest at a time, before midnight on October 14, 1932. The sessions do not overlap."
+},
+{
+"id": "t096",
+"s1": "Bramwell Freight Close Policy: Two different users with active Grade 7 Approver status in LedgerCore must approve every Class 1 manual journal entry in LedgerCore before 18:00 GMT on its close date. Manual journal entries above GBP 50,000.00 are Class 1.",
+"s2": "Same policy, section 5.1: A user who creates a manual journal entry in LedgerCore must not approve that entry.",
+"s3": "LedgerCore, Bramwell Freight: JE8841 | manual journal entry | GBP 84,500.00 | created by c.vance | created 30 Jan 2026, 14:15 GMT | close date 30 Jan 2026 | JE8841 had no approvals before 14:15 GMT that day. All through 30 Jan 2026 the only users with active Grade 7 Approver status in LedgerCore are c.vance and d.osei. The Close Policy is in force."
+},
+{
+"id": "t097",
+"s1": "A Class M2 municipal courier van must not carry more than 320 kg in its rear cargo bay on any trip.",
+"s2": "Ballot Custody Procedure, cl. 6.1: Every trip carrying sealed ballot canisters requires one 8 kg steel custody lockbox inside the rear cargo bay. Each sealed ballot canister weighs 22 kg in total. Nothing else is in the rear cargo bay.",
+"s3": "Halverton Election Administration Regulation, s 88.4: On polling night, the Ward Returning Officer shall carry all sealed ballot canisters from the ward count hall to the Central Canvass Depository in a single trip, inside the rear cargo bay of the officer's assigned Class M2 municipal courier van. Ward 12 has one Ward Returning Officer, one assigned Class M2 van, and 14 sealed ballot canisters to move on polling night."
+},
+{
+"id": "t098",
+"s1": "Same directive, section 9.5: When a scheduled flight carrying over 90 passengers lands, 3 certified firefighters must stand by at the north apron post. That post is separate from the main firehouse, so one firefighter cannot staff both at once.",
+"s2": "Veldora Aviation Directive 14, section 6.2: Category II aerodromes shall keep at least 4 certified firefighters at the main firehouse during active operations.",
+"s3": "Duty record, 14 October: At 09:40 scheduled flight VA412 landed at Kestrelburn Aerodrome with 108 passengers. Two of the aerodrome's 9 certified firefighters were away at the capital academy all day. The rest of the roster was on duty, and no outside personnel were allowed. Kestrelburn is a Category II aerodrome under Directive 14. Active operations ran from 06:00 to 22:00 that day."
+},
+{
+"id": "t099",
+"s1": "Westmere Medical Center, admission: Patient R.T. | adult, age 54 | actual body weight 64 kg | platelet count 68,000/mm3 | acute portal vein thrombosis | starts intravenous vernaparin | No other vernaparin is given. Day 1 of therapy is the first 24 hours from the bolus. Guideline 6.2 and the label are both in force for R.T.",
+"s2": "Vernaparin label, section 2.4: Total vernaparin given during Day 1 of therapy must not exceed 240 mg in patients with a platelet count between 50,000/mm3 and 99,000/mm3.",
+"s3": "Calderon Hepatology Guideline 6.2: On Day 1 of therapy, adults with acute portal vein thrombosis shall receive a 40 mg intravenous vernaparin bolus plus two intravenous doses of 1.5 mg/kg, at Hour 6 and Hour 12. Dosing uses actual body weight."
+},
+{
+"id": "t100",
+"s1": "KestrelBoot 1.8, rule 5.2.1: Regions BOOT_DIR, SLOT_A and SLOT_B in NOR_MAIN shall each take one or more whole erase blocks, and no two regions shall share an erase block.",
+"s2": "Same specification, rule 6.4.2: SLOT_A and SLOT_B shall each hold a complete uncompressed copy of APP_IMG plus a 16 KiB signature trailer. Nothing else is placed in either slot.",
+"s3": "Board revision D, flash map: NOR_MAIN | 896 KiB | seven erase blocks of 128 KiB. This one partition holds BOOT_DIR, SLOT_A and SLOT_B for firmware build 4.2, and the board has no other flash. For build 4.2, BOOT_DIR stores a 12 KiB directory and the uncompressed APP_IMG is 364 KiB."
+}
+]
